@@ -1,0 +1,11 @@
+/uploads/videos/*
+!/uploads/videos/.gitkeep
+
+/uploads/images/*
+!/uploads/images/.gitkeep
+
+/vendor/
+
+node_modules/
+
+.env
